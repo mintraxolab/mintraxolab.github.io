@@ -3,71 +3,254 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Wobbrick: Balance Tower · Privacy Policy</title>
+<title>Wobbrick · Privacy Policy</title>
+<link rel="icon" href="icon-512.png" />
 <style>
-  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #2a1a0d; background: #faf6ef; }
-  h1 { font-size: 26px; margin-bottom: 4px; }
-  h2 { font-size: 19px; margin-top: 32px; }
-  .muted { color: #7a6a5a; font-size: 14px; }
-  hr { border: 0; border-top: 1px solid #e2d6c4; margin: 48px 0; }
-  a { color: #8a5a22; }
+  :root { --wood: #5a3a20; --ink: #2a1a0d; --soft: #75614d; --paper: #fffdf9; --line: #e6dac8; --link: #85531c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.65 -apple-system, "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #f5eee3; }
+  header { background: var(--wood); color: #fbf1e0; }
+  .in { max-width: 760px; margin: 0 auto; padding: 24px 20px; }
+  .brand { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
+  .brand img { width: 56px; height: 56px; border-radius: 13px; }
+  .brand strong { font-size: 21px; line-height: 1.2; }
+  nav { display: none; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .js nav { display: flex; }
+  nav button { font: inherit; font-size: 15px; min-height: 40px; padding: 6px 14px; border-radius: 10px; border: 1px solid rgba(251, 241, 224, .45); background: none; color: inherit; cursor: pointer; }
+  nav button[aria-pressed="true"] { background: #fbf1e0; color: var(--wood); border-color: #fbf1e0; font-weight: 600; }
+  :focus-visible { outline: 3px solid #d9a45b; outline-offset: 2px; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 12px 56px; }
+  section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 26px 22px; margin-bottom: 20px; overflow-wrap: anywhere; }
+  .js section { display: none; }
+  .js section.on { display: block; }
+  h1 { font-size: 27px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 18px; line-height: 1.35; margin: 30px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .date { color: var(--soft); font-size: 14px; margin-bottom: 18px; }
+  a { color: var(--link); }
 </style>
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
+<header><div class="in">
+  <a class="brand" href="index.html"><img src="icon-512.png" alt="" width="56" height="56" /><strong>Wobbrick</strong></a>
+  <nav aria-label="Language">
+    <button type="button" data-to="en" lang="en">English</button>
+    <button type="button" data-to="tr" lang="tr">Türkçe</button>
+    <button type="button" data-to="de" lang="de">Deutsch</button>
+    <button type="button" data-to="fr" lang="fr">Français</button>
+    <button type="button" data-to="it" lang="it">Italiano</button>
+    <button type="button" data-to="es" lang="es">Español</button>
+  </nav>
+</div></header>
+<main>
 
+<section lang="en" class="on">
 <h1>Privacy Policy</h1>
-<p class="muted">Wobbrick: Balance Tower · Last updated: December 26, 2026</p>
-
-<p>Wobbrick: Balance Tower ("the game") is made by Mert Isler. This page explains what data the game uses. In short: the game itself collects nothing about you. The only data that leaves your device goes to Google AdMob, and only for the optional ads that give you extra hearts.</p>
-
-<h2>What stays on your device</h2>
-<p>Your progress (levels reached, best scores, the run you left off), and your settings (language, sound, vibration) are saved only on your device. They are never sent to us or to anyone else. Deleting the game deletes them.</p>
-<p>The game has no account, no sign-in, no chat and no in-app purchases. We do not run any server.</p>
-
-<h2>Ads (Google AdMob)</h2>
-<p>The game shows an ad only when you choose to watch one to get an extra heart. These ads are provided by Google AdMob. To show and measure ads, Google may collect:</p>
+<p class="date">Last updated: December 26, 2026</p>
+<p>Wobbrick: Balance Tower ("the game") is made by Mert Isler, an independent developer in Türkiye. In short: the game itself collects nothing about you. Data leaves your device only for the optional ads that give you extra hearts, and it goes to Google AdMob.</p>
+<h2>1. No account, no server</h2>
+<p>The game has no account, sign-in, chat or in-app purchases. We run no server for it, and we do not collect, store or sell your personal data.</p>
+<h2>2. What stays on your device</h2>
+<p>Your progress (levels, best scores, the run you left off) and your settings (language, sound, vibration) are saved only on your device. Deleting the game deletes them.</p>
+<h2>3. Ads (Google AdMob)</h2>
+<p>The game shows an ad only when you choose to watch one for an extra heart. To show and measure ads and to keep its service working, Google may collect:</p>
 <ul>
-  <li>device information (model, operating system, language) and your approximate location from your IP address;</li>
-  <li>the advertising identifier (IDFA) — <strong>only if you allow tracking</strong> when iOS asks ("Allow app to track"). If you choose "Ask App Not to Track", ads are still shown, but not personalised by that identifier;</li>
-  <li>ad interactions (whether an ad was shown, watched or tapped), and diagnostic data about ad performance.</li>
+<li>your device's advertising identifier (IDFA), only if you allow tracking when iOS asks, and other app or device identifiers;</li>
+<li>your IP address and the approximate location derived from it;</li>
+<li>device and app information, such as model, operating system and language;</li>
+<li>how you interact with ads, and crash and performance data.</li>
 </ul>
-<p>In the European Economic Area, the UK and Switzerland, Google's consent form is shown before the first ad, and you can choose whether ads are personalised. Google's use of this data is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<p>You can change the tracking permission at any time in iOS Settings → Privacy &amp; Security → Tracking.</p>
-
-<h2>Children</h2>
+<p>If you do not allow tracking, you can still watch ads and earn hearts. You can change this at any time in iOS Settings › Privacy &amp; Security › Tracking.</p>
+<p>In the European Economic Area, the UK and Switzerland, Google's consent form asks for your choice before the first ad. You can change that choice later in the game under Settings › Privacy choices.</p>
+<p>More: <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+<h2>4. If you write to us</h2>
+<p>If you send us an email, we use your address and message only to answer you.</p>
+<h2>5. Children</h2>
 <p>The game is not directed at children under 13, and we do not knowingly collect personal data from children.</p>
+<h2>6. Your rights</h2>
+<p>Depending on where you live, laws such as the GDPR or Türkiye's KVKK give you the right to access, correct or delete your personal data and to withdraw your consent. We hold no game data about you; for a support email you sent us, just write to us. For ad data, please contact Google. You also have the right to complain to your data protection authority.</p>
+<h2>7. Changes and contact</h2>
+<p>If this policy changes, the new version will be posted here with a new date.</p>
+<p>Mert Isler, Türkiye<br /><a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+</section>
 
-<h2>Changes and contact</h2>
-<p>If this policy changes, the new version will be posted on this page with a new date. Questions: <a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
-
-<hr />
-
-<h1 lang="tr">Gizlilik Politikası</h1>
-<p class="muted" lang="tr">Wobbrick: Denge Kulesi · Son güncelleme: 26 Aralık 2026</p>
-
-<div lang="tr">
-<p>Wobbrick: Denge Kulesi'ni ("oyun") Mert Isler geliştirmiştir. Kısaca: oyunun kendisi senin hakkında hiçbir veri toplamaz. Cihazından çıkan tek veri, isteğe bağlı ek kalp reklamları için Google AdMob'a gider.</p>
-
-<h2>Cihazında kalanlar</h2>
-<p>İlerlemen (ulaştığın bölümler, en iyi skorların, kaldığın oyun) ve ayarların (dil, ses, titreşim) yalnızca cihazında saklanır; bize ya da başka birine gönderilmez. Oyunu silince bunlar da silinir.</p>
-<p>Oyunda hesap, giriş, sohbet ya da uygulama içi satın alma yoktur. Bir sunucumuz yoktur.</p>
-
-<h2>Reklamlar (Google AdMob)</h2>
-<p>Oyun yalnızca sen ek kalp için reklam izlemeyi seçtiğinde reklam gösterir. Reklamları Google AdMob sağlar. Reklamı göstermek ve ölçmek için Google şunları toplayabilir:</p>
+<section lang="tr">
+<h1>Gizlilik Politikası</h1>
+<p class="date">Son güncelleme: 26 Aralık 2026</p>
+<p>Wobbrick: Denge Kulesi'ni ("oyun") Türkiye'de yaşayan bağımsız geliştirici Mert Isler geliştirmiştir. Kısaca: oyunun kendisi senin hakkında hiçbir veri toplamaz. Cihazından yalnızca isteğe bağlı ek kalp reklamları için veri çıkar ve bu veri Google AdMob'a gider.</p>
+<h2>1. Hesap ve sunucu yok</h2>
+<p>Oyunda hesap, giriş, sohbet ya da uygulama içi satın alma yoktur. Oyun için bir sunucumuz yoktur; kişisel verilerini toplamayız, saklamayız ve satmayız.</p>
+<h2>2. Cihazında kalanlar</h2>
+<p>İlerlemen (bölümler, en iyi skorlar, kaldığın oyun) ve ayarların (dil, ses, titreşim) yalnızca cihazında saklanır. Oyunu silince bunlar da silinir.</p>
+<h2>3. Reklamlar (Google AdMob)</h2>
+<p>Oyun yalnızca sen ek kalp için reklam izlemeyi seçtiğinde reklam gösterir. Google, reklamları göstermek, ölçmek ve hizmetini çalışır tutmak için şunları toplayabilir:</p>
 <ul>
-  <li>cihaz bilgileri (model, işletim sistemi, dil) ve IP adresinden yaklaşık konum;</li>
-  <li>reklam kimliği (IDFA) — <strong>yalnızca</strong> iOS sorduğunda izlemeye izin verirsen. "Uygulamadan İzlememesini İste" dersen reklamlar yine gösterilir ama bu kimlikle kişiselleştirilmez;</li>
-  <li>reklam etkileşimleri (reklamın gösterilmesi, izlenmesi, dokunulması) ve reklam performansına ait tanılama verileri.</li>
+<li>cihazının reklam kimliği (IDFA), yalnızca iOS sorduğunda izlemeye izin verirsen; ayrıca başka uygulama ya da cihaz kimlikleri;</li>
+<li>IP adresin ve ondan çıkarılan yaklaşık konum;</li>
+<li>model, işletim sistemi ve dil gibi cihaz ve uygulama bilgileri;</li>
+<li>reklamlarla etkileşimin, çökme ve performans verileri.</li>
 </ul>
-<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk reklamdan önce Google'ın onay formu gösterilir ve reklamların kişiselleştirilip kişiselleştirilmeyeceğini sen seçersin. Ayrıntılar: <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>.</p>
-<p>İzleme iznini istediğin zaman iOS Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden değiştirebilirsin.</p>
-
-<h2>Çocuklar</h2>
+<p>İzlemeye izin vermesen de reklam izleyip kalp kazanabilirsin. Bu izni istediğin zaman iOS Ayarlar › Gizlilik ve Güvenlik › İzleme bölümünden değiştirebilirsin.</p>
+<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk reklamdan önce Google'ın onay formu tercihini sorar. Bu tercihi sonradan oyundaki Ayarlar › Gizlilik tercihleri bölümünden değiştirebilirsin.</p>
+<p>Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı</a> ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>.</p>
+<h2>4. Bize yazarsan</h2>
+<p>Bize e-posta gönderirsen adresini ve mesajını yalnızca sana yanıt vermek için kullanırız.</p>
+<h2>5. Çocuklar</h2>
 <p>Oyun 13 yaşından küçük çocuklara yönelik değildir; çocuklardan bilerek kişisel veri toplamayız.</p>
+<h2>6. Hakların</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve AB Genel Veri Koruma Tüzüğü (GDPR) gibi yasalar, yaşadığın yere göre sana kişisel verilerine erişme, bunları düzeltme ya da sildirme ve onayını geri çekme hakkı verir. Oyunla ilgili hiçbir verin bizde bulunmaz; bize gönderdiğin bir destek e-postası için yazman yeterlidir. Reklam verileri için Google'a başvurabilirsin. Veri koruma kurumuna şikâyette bulunma hakkın da vardır.</p>
+<h2>7. Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse yeni hâli yeni tarihle burada yayımlanır.</p>
+<p>Mert Isler, Türkiye<br /><a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+</section>
 
-<h2>Değişiklikler ve iletişim</h2>
-<p>Bu politika değişirse yeni hâli yeni tarihle bu sayfada yayımlanır. Sorular için: <a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
-</div>
+<section lang="de">
+<h1>Datenschutzerklärung</h1>
+<p class="date">Letzte Aktualisierung: 26. Dezember 2026</p>
+<p>Wobbrick („das Spiel“) wird von Mert Isler entwickelt, einem unabhängigen Entwickler in der Türkei. Kurz gesagt: Das Spiel selbst sammelt keine Daten über dich. Daten verlassen dein Gerät nur für die freiwillige Werbung, die dir zusätzliche Herzen gibt, und gehen an Google AdMob.</p>
+<h2>1. Kein Konto, kein Server</h2>
+<p>Das Spiel hat kein Konto, keine Anmeldung, keinen Chat und keine In-App-Käufe. Wir betreiben dafür keinen Server und erheben, speichern oder verkaufen keine personenbezogenen Daten.</p>
+<h2>2. Was auf deinem Gerät bleibt</h2>
+<p>Dein Fortschritt (Level, Bestwerte, der zuletzt gespielte Stand) und deine Einstellungen (Sprache, Ton, Vibration) werden nur auf deinem Gerät gespeichert. Wenn du das Spiel löschst, werden auch sie gelöscht.</p>
+<h2>3. Werbung (Google AdMob)</h2>
+<p>Das Spiel zeigt nur dann Werbung, wenn du dich für ein zusätzliches Herz dafür entscheidest. Um Werbung anzuzeigen und zu messen und den Dienst zu betreiben, kann Google Folgendes erheben:</p>
+<ul>
+<li>die Werbe-ID deines Geräts (IDFA), nur wenn du das Tracking auf Nachfrage von iOS erlaubst, sowie andere App- oder Gerätekennungen;</li>
+<li>deine IP-Adresse und den daraus abgeleiteten ungefähren Standort;</li>
+<li>Geräte- und App-Informationen wie Modell, Betriebssystem und Sprache;</li>
+<li>deine Interaktionen mit Werbung sowie Absturz- und Leistungsdaten.</li>
+</ul>
+<p>Auch ohne Tracking-Erlaubnis kannst du Werbung ansehen und Herzen erhalten. Du kannst das jederzeit in den iOS-Einstellungen unter Datenschutz &amp; Sicherheit › Tracking ändern.</p>
+<p>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz fragt das Einwilligungsformular von Google vor der ersten Werbung nach deiner Wahl. Du kannst sie später im Spiel unter Einstellungen › Datenschutzoptionen ändern.</p>
+<p>Mehr dazu: <a href="https://policies.google.com/technologies/partner-sites?hl=de">Wie Google Informationen aus Apps verwendet, die Google-Dienste nutzen</a> und die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</p>
+<h2>4. Wenn du uns schreibst</h2>
+<p>Wenn du uns eine E-Mail schickst, verwenden wir deine Adresse und Nachricht nur, um dir zu antworten.</p>
+<h2>5. Kinder</h2>
+<p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und wir erheben nicht wissentlich personenbezogene Daten von Kindern.</p>
+<h2>6. Deine Rechte</h2>
+<p>Je nach Wohnort geben dir Gesetze wie die DSGVO das Recht, Auskunft über deine personenbezogenen Daten zu erhalten, sie berichtigen oder löschen zu lassen und deine Einwilligung zu widerrufen. Wir haben keine Spieldaten über dich; bei einer Support-E-Mail an uns genügt eine Nachricht. Wende dich für Werbedaten bitte an Google. Du kannst dich außerdem bei deiner Datenschutzbehörde beschweren.</p>
+<h2>7. Änderungen und Kontakt</h2>
+<p>Wenn sich diese Erklärung ändert, veröffentlichen wir die neue Fassung hier mit neuem Datum.</p>
+<p>Mert Isler, Türkei<br /><a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+</section>
 
+<section lang="fr">
+<h1>Politique de confidentialité</h1>
+<p class="date">Dernière mise à jour : 26 décembre 2026</p>
+<p>Wobbrick (« le jeu ») est créé par Mert Isler, développeur indépendant en Turquie. En bref : le jeu lui-même ne collecte rien sur toi. Des données ne quittent ton appareil que pour les pubs facultatives qui donnent des cœurs bonus, et elles vont à Google AdMob.</p>
+<h2>1. Ni compte, ni serveur</h2>
+<p>Le jeu n'a ni compte, ni connexion, ni chat, ni achat intégré. Nous n'avons pas de serveur pour le jeu et nous ne collectons, ne conservons ni ne vendons tes données personnelles.</p>
+<h2>2. Ce qui reste sur ton appareil</h2>
+<p>Ta progression (niveaux, meilleurs scores, partie en cours) et tes réglages (langue, son, vibrations) sont enregistrés uniquement sur ton appareil. Supprimer le jeu les supprime aussi.</p>
+<h2>3. Publicités (Google AdMob)</h2>
+<p>Le jeu n'affiche une pub que si tu choisis d'en regarder une pour un cœur bonus. Pour afficher et mesurer les pubs et faire fonctionner son service, Google peut collecter :</p>
+<ul>
+<li>l'identifiant publicitaire de ton appareil (IDFA), seulement si tu autorises le suivi quand iOS le demande, et d'autres identifiants d'app ou d'appareil ;</li>
+<li>ton adresse IP et la position approximative qui en est déduite ;</li>
+<li>des informations sur l'appareil et l'app, comme le modèle, le système et la langue ;</li>
+<li>tes interactions avec les pubs, ainsi que des données de plantage et de performance.</li>
+</ul>
+<p>Si tu refuses le suivi, tu peux quand même regarder des pubs et gagner des cœurs. Tu peux changer ce choix à tout moment dans les Réglages iOS › Confidentialité et sécurité › Suivi.</p>
+<p>Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le formulaire de consentement de Google te demande ton choix avant la première pub. Tu peux le modifier plus tard dans le jeu, dans Réglages › Choix de confidentialité.</p>
+<p>En savoir plus : <a href="https://policies.google.com/technologies/partner-sites?hl=fr">Comment Google utilise les informations des apps qui utilisent ses services</a> et les <a href="https://policies.google.com/privacy?hl=fr">Règles de confidentialité de Google</a>.</p>
+<h2>4. Si tu nous écris</h2>
+<p>Si tu nous envoies un e-mail, nous utilisons ton adresse et ton message uniquement pour te répondre.</p>
+<h2>5. Enfants</h2>
+<p>Le jeu ne s'adresse pas aux enfants de moins de 13 ans et nous ne collectons pas sciemment de données personnelles d'enfants.</p>
+<h2>6. Tes droits</h2>
+<p>Selon ton lieu de résidence, des lois comme le RGPD te donnent le droit d'accéder à tes données personnelles, de les faire corriger ou supprimer et de retirer ton consentement. Nous n'avons aucune donnée de jeu te concernant ; pour un e-mail d'assistance que tu nous as envoyé, il suffit de nous écrire. Pour les données publicitaires, adresse-toi à Google. Tu peux aussi déposer une plainte auprès de ton autorité de protection des données.</p>
+<h2>7. Modifications et contact</h2>
+<p>Si cette politique change, la nouvelle version sera publiée ici avec une nouvelle date.</p>
+<p>Mert Isler, Turquie<br /><a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+</section>
+
+<section lang="it">
+<h1>Informativa sulla privacy</h1>
+<p class="date">Ultimo aggiornamento: 26 dicembre 2026</p>
+<p>Wobbrick ("il gioco") è creato da Mert Isler, sviluppatore indipendente in Turchia. In breve: il gioco in sé non raccoglie nulla su di te. I dati lasciano il tuo dispositivo solo per le pubblicità facoltative che danno cuori extra, e vanno a Google AdMob.</p>
+<h2>1. Nessun account, nessun server</h2>
+<p>Il gioco non ha account, accesso, chat o acquisti in-app. Non gestiamo alcun server per il gioco e non raccogliamo, conserviamo o vendiamo i tuoi dati personali.</p>
+<h2>2. Cosa resta sul tuo dispositivo</h2>
+<p>I tuoi progressi (livelli, record, partita in corso) e le tue impostazioni (lingua, audio, vibrazione) sono salvati solo sul tuo dispositivo. Eliminando il gioco vengono eliminati anche loro.</p>
+<h2>3. Pubblicità (Google AdMob)</h2>
+<p>Il gioco mostra una pubblicità solo quando scegli di guardarne una per un cuore extra. Per mostrare e misurare le pubblicità e far funzionare il servizio, Google può raccogliere:</p>
+<ul>
+<li>l'identificatore pubblicitario del dispositivo (IDFA), solo se consenti il tracciamento quando iOS lo chiede, e altri identificatori dell'app o del dispositivo;</li>
+<li>il tuo indirizzo IP e la posizione approssimativa che ne deriva;</li>
+<li>informazioni sul dispositivo e sull'app, come modello, sistema operativo e lingua;</li>
+<li>le tue interazioni con le pubblicità e i dati su arresti anomali e prestazioni.</li>
+</ul>
+<p>Se non consenti il tracciamento, puoi comunque guardare le pubblicità e ottenere cuori. Puoi cambiare idea in qualsiasi momento in Impostazioni di iOS › Privacy e sicurezza › Tracciamento.</p>
+<p>Nello Spazio economico europeo, nel Regno Unito e in Svizzera, il modulo di consenso di Google chiede la tua scelta prima della prima pubblicità. Puoi modificarla in seguito nel gioco, in Impostazioni › Preferenze privacy.</p>
+<p>Altre informazioni: <a href="https://policies.google.com/technologies/partner-sites?hl=it">Come Google utilizza le informazioni delle app che usano i suoi servizi</a> e le <a href="https://policies.google.com/privacy?hl=it">Norme sulla privacy di Google</a>.</p>
+<h2>4. Se ci scrivi</h2>
+<p>Se ci invii un'email, usiamo il tuo indirizzo e il tuo messaggio solo per risponderti.</p>
+<h2>5. Minori</h2>
+<p>Il gioco non è rivolto ai minori di 13 anni e non raccogliamo consapevolmente dati personali di minori.</p>
+<h2>6. I tuoi diritti</h2>
+<p>A seconda di dove vivi, leggi come il GDPR ti danno il diritto di accedere ai tuoi dati personali, di farli correggere o cancellare e di revocare il consenso. Non abbiamo dati di gioco su di te; per un'email di assistenza che ci hai inviato, basta scriverci. Per i dati pubblicitari rivolgiti a Google. Puoi anche presentare un reclamo all'autorità per la protezione dei dati.</p>
+<h2>7. Modifiche e contatti</h2>
+<p>Se questa informativa cambia, la nuova versione sarà pubblicata qui con una nuova data.</p>
+<p>Mert Isler, Turchia<br /><a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+</section>
+
+<section lang="es">
+<h1>Política de privacidad</h1>
+<p class="date">Última actualización: 26 de diciembre de 2026</p>
+<p>Wobbrick ("el juego") está creado por Mert Isler, desarrollador independiente en Turquía. En resumen: el juego en sí no recopila nada sobre ti. Los datos solo salen de tu dispositivo por los anuncios opcionales que dan corazones extra, y van a Google AdMob.</p>
+<h2>1. Sin cuenta ni servidor</h2>
+<p>El juego no tiene cuenta, inicio de sesión, chat ni compras dentro de la app. No tenemos ningún servidor para el juego y no recopilamos, guardamos ni vendemos tus datos personales.</p>
+<h2>2. Lo que se queda en tu dispositivo</h2>
+<p>Tu progreso (niveles, mejores puntuaciones, la partida en curso) y tus ajustes (idioma, sonido, vibración) se guardan solo en tu dispositivo. Al eliminar el juego, también se eliminan.</p>
+<h2>3. Anuncios (Google AdMob)</h2>
+<p>El juego muestra un anuncio solo cuando eliges ver uno para conseguir un corazón extra. Para mostrar y medir anuncios y mantener su servicio en funcionamiento, Google puede recopilar:</p>
+<ul>
+<li>el identificador de publicidad de tu dispositivo (IDFA), solo si permites el rastreo cuando iOS lo pregunta, y otros identificadores de la app o del dispositivo;</li>
+<li>tu dirección IP y la ubicación aproximada que se obtiene de ella;</li>
+<li>información del dispositivo y de la app, como el modelo, el sistema operativo y el idioma;</li>
+<li>tus interacciones con los anuncios y datos de fallos y rendimiento.</li>
+</ul>
+<p>Si no permites el rastreo, puedes ver anuncios y ganar corazones igualmente. Puedes cambiarlo cuando quieras en Ajustes de iOS › Privacidad y seguridad › Rastreo.</p>
+<p>En el Espacio Económico Europeo, el Reino Unido y Suiza, el formulario de consentimiento de Google te pregunta tu elección antes del primer anuncio. Puedes cambiarla después en el juego, en Ajustes › Opciones de privacidad.</p>
+<p>Más información: <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo utiliza Google la información de las apps que usan sus servicios</a> y la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a>.</p>
+<h2>4. Si nos escribes</h2>
+<p>Si nos envías un correo, usamos tu dirección y tu mensaje solo para responderte.</p>
+<h2>5. Menores</h2>
+<p>El juego no está dirigido a menores de 13 años y no recopilamos datos personales de menores a sabiendas.</p>
+<h2>6. Tus derechos</h2>
+<p>Según dónde vivas, leyes como el RGPD te dan derecho a acceder a tus datos personales, a corregirlos o eliminarlos y a retirar tu consentimiento. No tenemos datos de juego sobre ti; si nos enviaste un correo de soporte, basta con escribirnos. Para los datos de anuncios, dirígete a Google. También puedes presentar una reclamación ante tu autoridad de protección de datos.</p>
+<h2>7. Cambios y contacto</h2>
+<p>Si esta política cambia, la nueva versión se publicará aquí con una nueva fecha.</p>
+<p>Mert Isler, Turquía<br /><a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+</section>
+
+</main>
+<script>
+(function () {
+  var sections = document.querySelectorAll('section');
+  var buttons = document.querySelectorAll('nav button');
+  function known(l) { return !!document.querySelector('section[lang="' + l + '"]'); }
+  function show(l) {
+    sections.forEach(function (s) { s.classList.toggle('on', s.lang === l); });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.to === l)); });
+    document.documentElement.lang = l;
+    document.title = 'Wobbrick · ' + document.querySelector('section.on h1').textContent;
+  }
+  // ?lang=tr wins, then the visitor's own languages, then English.
+  var asked = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var wanted = [asked].concat([].slice.call(navigator.languages || [navigator.language || 'en']));
+  var pick = wanted.map(function (l) { return l.toLowerCase().split('-')[0]; }).filter(function (l) { return /^[a-z]{2}$/.test(l) && known(l); })[0] || 'en';
+  show(pick);
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      show(b.dataset.to);
+      try { history.replaceState(null, '', '?lang=' + b.dataset.to); } catch (e) { /* opened as a file */ }
+    });
+  });
+})();
+</script>
 </body>
 </html>
