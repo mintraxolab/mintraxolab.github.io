@@ -237,6 +237,7 @@
     sections.forEach(function (s) { s.classList.toggle('on', s.lang === l); });
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.to === l)); });
     document.documentElement.lang = l;
+    document.querySelector('.brand').href = 'index.html?lang=' + l;
     document.title = 'Wobbrick · ' + document.querySelector('section.on h1').textContent;
   }
   // ?lang=tr wins, then the visitor's own languages, then English.

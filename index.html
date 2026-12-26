@@ -3,28 +3,200 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Wobbrick: Balance Tower</title>
+<title>Wobbrick · Support</title>
+<link rel="icon" href="icon-512.png" />
 <style>
-  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; color: #2a1a0d; background: #faf6ef; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  h2 { font-size: 19px; margin-top: 32px; }
-  img { width: 96px; height: 96px; border-radius: 22px; }
-  a { color: #8a5a22; }
+  :root { --wood: #5a3a20; --ink: #2a1a0d; --soft: #75614d; --paper: #fffdf9; --line: #e6dac8; --link: #85531c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.65 -apple-system, "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #f5eee3; }
+  header { background: var(--wood); color: #fbf1e0; }
+  .in { max-width: 760px; margin: 0 auto; padding: 24px 20px; }
+  .brand { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
+  .brand img { width: 56px; height: 56px; border-radius: 13px; }
+  .brand strong { font-size: 21px; line-height: 1.2; }
+  nav { display: none; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .js nav { display: flex; }
+  nav button { font: inherit; font-size: 15px; min-height: 40px; padding: 6px 14px; border-radius: 10px; border: 1px solid rgba(251, 241, 224, .45); background: none; color: inherit; cursor: pointer; }
+  nav button[aria-pressed="true"] { background: #fbf1e0; color: var(--wood); border-color: #fbf1e0; font-weight: 600; }
+  :focus-visible { outline: 3px solid #d9a45b; outline-offset: 2px; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 12px 56px; }
+  section { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 26px 22px; margin-bottom: 20px; overflow-wrap: anywhere; }
+  .js section { display: none; }
+  .js section.on { display: block; }
+  h1 { font-size: 27px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 18px; line-height: 1.35; margin: 30px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .date { color: var(--soft); font-size: 14px; margin-bottom: 18px; }
+  a { color: var(--link); }
+  .mail { display: inline-block; padding: 10px 16px; border-radius: 10px; background: var(--wood); color: #fbf1e0; font-weight: 600; text-decoration: none; }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 14px; }
+  dd { margin: 2px 0 0; }
+  .foot { margin: 28px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
 </style>
+<script>document.documentElement.className = 'js';</script>
 </head>
 <body>
-<img src="icon-512.png" alt="" />
+<header><div class="in">
+  <a class="brand" href="index.html"><img src="icon-512.png" alt="" width="56" height="56" /><strong>Wobbrick</strong></a>
+  <nav aria-label="Language">
+    <button type="button" data-to="en" lang="en">English</button>
+    <button type="button" data-to="tr" lang="tr">Türkçe</button>
+    <button type="button" data-to="de" lang="de">Deutsch</button>
+    <button type="button" data-to="fr" lang="fr">Français</button>
+    <button type="button" data-to="it" lang="it">Italiano</button>
+    <button type="button" data-to="es" lang="es">Español</button>
+  </nav>
+</div></header>
+<main>
+
+<section lang="en" class="on">
 <h1>Wobbrick: Balance Tower</h1>
-<p>A one-tap physics game: blocks swing on a rope, tap to drop them onto a seesaw and keep the tower standing. Nine worlds, 135 levels and an endless Record Mode.</p>
-
+<p>A one-tap physics game: blocks swing on a rope, and you tap to drop them onto a seesaw and keep the tower standing. Nine worlds, 135 levels and an endless Record Mode.</p>
 <h2>Support</h2>
-<p>Found a bug or have a question? Write to <a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a>. Please mention your device model and iOS version.</p>
-<p><strong>Your progress</strong> is saved on your device only. Deleting the game deletes it.</p>
-<p><strong>Extra hearts:</strong> watching an ad is always optional, up to 2 per level, and hearts never go above 5.</p>
+<p>Found a bug or have a question? Write to us and mention your iPhone model and iOS version. A screenshot helps too.</p>
+<p><a class="mail" href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+<h2>Frequently asked</h2>
+<dl>
+<dt>Where is my progress saved?</dt>
+<dd>Only on your device. If you delete the game, your progress is deleted too.</dd>
+<dt>How do I get extra hearts?</dt>
+<dd>Tap an empty heart and watch a short ad. This is always optional: up to 2 per level, and never more than 5 hearts in total.</dd>
+<dt>I lost all my hearts. Where do I continue?</dt>
+<dd>From the last checkpoint you reached in that world: level 3, 8 or 12. Before level 3, you start again from level 1.</dd>
+<dt>How do I change the language?</dt>
+<dd>In the game, open Settings › Language.</dd>
+</dl>
+<p class="foot"><a href="privacy.html?lang=en">Privacy Policy</a></p>
+</section>
 
-<h2>Destek (Türkçe)</h2>
-<p>Bir hata mı buldun, sorun mu var? <a href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a> adresine yaz; cihaz modelini ve iOS sürümünü de belirt.</p>
+<section lang="tr">
+<h1>Wobbrick: Denge Kulesi</h1>
+<p>Tek dokunuşla oynanan bir fizik oyunu: bloklar ipte sallanır, dokunup tahterevalliye bırakır ve kuleyi ayakta tutarsın. Dokuz dünya, 135 bölüm ve sonsuz bir Rekor Modu.</p>
+<h2>Destek</h2>
+<p>Bir hata mı buldun ya da sorun mu var? Bize yaz; iPhone modelini ve iOS sürümünü de belirt. Ekran görüntüsü de işimizi kolaylaştırır.</p>
+<p><a class="mail" href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+<h2>Sık sorulanlar</h2>
+<dl>
+<dt>İlerlemem nerede kaydediliyor?</dt>
+<dd>Yalnızca cihazında. Oyunu silersen ilerlemen de silinir.</dd>
+<dt>Ek kalbi nasıl alırım?</dt>
+<dd>Boş bir kalbe dokunup kısa bir reklam izle. Bu her zaman isteğe bağlıdır: bölüm başına en fazla 2, toplamda en fazla 5 kalp.</dd>
+<dt>Bütün kalplerim bitti, nereden devam ederim?</dt>
+<dd>O dünyada ulaştığın son kontrol noktasından: 3, 8 ya da 12. bölüm. 3. bölümden önceysen 1. bölümden başlarsın.</dd>
+<dt>Dili nasıl değiştiririm?</dt>
+<dd>Oyunda Ayarlar › Dil bölümünden.</dd>
+</dl>
+<p class="foot"><a href="privacy.html?lang=tr">Gizlilik Politikası</a></p>
+</section>
 
-<p><a href="privacy.html">Privacy Policy · Gizlilik Politikası</a></p>
+<section lang="de">
+<h1>Wobbrick: Balance Tower</h1>
+<p>Ein Physikspiel mit nur einem Tipp: Blöcke schwingen an einem Seil, du lässt sie auf eine Wippe fallen und hältst den Turm aufrecht. Neun Welten, 135 Level und ein endloser Rekordmodus.</p>
+<h2>Support</h2>
+<p>Einen Fehler gefunden oder eine Frage? Schreib uns und nenne dein iPhone-Modell und deine iOS-Version. Ein Screenshot hilft auch.</p>
+<p><a class="mail" href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+<h2>Häufige Fragen</h2>
+<dl>
+<dt>Wo wird mein Fortschritt gespeichert?</dt>
+<dd>Nur auf deinem Gerät. Wenn du das Spiel löschst, wird auch dein Fortschritt gelöscht.</dd>
+<dt>Wie bekomme ich zusätzliche Herzen?</dt>
+<dd>Tippe auf ein leeres Herz und sieh dir eine kurze Werbung an. Das ist immer freiwillig: bis zu 2 pro Level und nie mehr als 5 Herzen insgesamt.</dd>
+<dt>Alle Herzen sind weg. Wo geht es weiter?</dt>
+<dd>Beim letzten Checkpoint, den du in dieser Welt erreicht hast: Level 3, 8 oder 12. Vor Level 3 beginnst du wieder bei Level 1.</dd>
+<dt>Wie ändere ich die Sprache?</dt>
+<dd>Im Spiel unter Einstellungen › Sprache.</dd>
+</dl>
+<p class="foot"><a href="privacy.html?lang=de">Datenschutzerklärung</a></p>
+</section>
+
+<section lang="fr">
+<h1>Wobbrick: Balance Tower</h1>
+<p>Un jeu de physique qui se joue d'un seul doigt : les blocs se balancent au bout d'une corde, tu les lâches sur une bascule et tu gardes la tour debout. Neuf mondes, 135 niveaux et un Mode Record sans fin.</p>
+<h2>Assistance</h2>
+<p>Un bug ou une question ? Écris-nous en indiquant ton modèle d'iPhone et ta version d'iOS. Une capture d'écran aide aussi.</p>
+<p><a class="mail" href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+<h2>Questions fréquentes</h2>
+<dl>
+<dt>Où ma progression est-elle enregistrée ?</dt>
+<dd>Uniquement sur ton appareil. Si tu supprimes le jeu, ta progression est supprimée aussi.</dd>
+<dt>Comment obtenir des cœurs bonus ?</dt>
+<dd>Touche un cœur vide et regarde une courte pub. C'est toujours facultatif : jusqu'à 2 par niveau, et jamais plus de 5 cœurs au total.</dd>
+<dt>J'ai perdu tous mes cœurs. Où est-ce que je reprends ?</dt>
+<dd>Au dernier point de contrôle atteint dans ce monde : niveau 3, 8 ou 12. Avant le niveau 3, tu repars du niveau 1.</dd>
+<dt>Comment changer la langue ?</dt>
+<dd>Dans le jeu, ouvre Réglages › Langue.</dd>
+</dl>
+<p class="foot"><a href="privacy.html?lang=fr">Politique de confidentialité</a></p>
+</section>
+
+<section lang="it">
+<h1>Wobbrick: Balance Tower</h1>
+<p>Un gioco di fisica da giocare con un tocco: i blocchi oscillano appesi a una corda, li lasci cadere su un'altalena e tieni in piedi la torre. Nove mondi, 135 livelli e una Modalità Record infinita.</p>
+<h2>Assistenza</h2>
+<p>Hai trovato un errore o hai una domanda? Scrivici indicando il modello di iPhone e la versione di iOS. Anche uno screenshot è utile.</p>
+<p><a class="mail" href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+<h2>Domande frequenti</h2>
+<dl>
+<dt>Dove vengono salvati i miei progressi?</dt>
+<dd>Solo sul tuo dispositivo. Se elimini il gioco, vengono eliminati anche i progressi.</dd>
+<dt>Come ottengo cuori extra?</dt>
+<dd>Tocca un cuore vuoto e guarda una breve pubblicità. È sempre facoltativo: fino a 2 per livello e mai più di 5 cuori in totale.</dd>
+<dt>Ho perso tutti i cuori. Da dove riprendo?</dt>
+<dd>Dall'ultimo checkpoint raggiunto in quel mondo: livello 3, 8 o 12. Prima del livello 3, ricominci dal livello 1.</dd>
+<dt>Come cambio la lingua?</dt>
+<dd>Nel gioco, apri Impostazioni › Lingua.</dd>
+</dl>
+<p class="foot"><a href="privacy.html?lang=it">Informativa sulla privacy</a></p>
+</section>
+
+<section lang="es">
+<h1>Wobbrick: Balance Tower</h1>
+<p>Un juego de física que se juega con un toque: los bloques se balancean en una cuerda, los sueltas sobre un balancín y mantienes la torre en pie. Nueve mundos, 135 niveles y un Modo Récord infinito.</p>
+<h2>Ayuda</h2>
+<p>¿Has encontrado un error o tienes una pregunta? Escríbenos e indica tu modelo de iPhone y tu versión de iOS. Una captura de pantalla también ayuda.</p>
+<p><a class="mail" href="mailto:mintraxxo@gmail.com">mintraxxo@gmail.com</a></p>
+<h2>Preguntas frecuentes</h2>
+<dl>
+<dt>¿Dónde se guarda mi progreso?</dt>
+<dd>Solo en tu dispositivo. Si eliminas el juego, también se elimina tu progreso.</dd>
+<dt>¿Cómo consigo corazones extra?</dt>
+<dd>Toca un corazón vacío y mira un anuncio corto. Siempre es opcional: hasta 2 por nivel y nunca más de 5 corazones en total.</dd>
+<dt>He perdido todos los corazones. ¿Desde dónde sigo?</dt>
+<dd>Desde el último punto de control al que llegaste en ese mundo: nivel 3, 8 o 12. Antes del nivel 3, vuelves a empezar desde el nivel 1.</dd>
+<dt>¿Cómo cambio el idioma?</dt>
+<dd>En el juego, abre Ajustes › Idioma.</dd>
+</dl>
+<p class="foot"><a href="privacy.html?lang=es">Política de privacidad</a></p>
+</section>
+
+</main>
+<script>
+(function () {
+  var sections = document.querySelectorAll('section');
+  var buttons = document.querySelectorAll('nav button');
+  function known(l) { return !!document.querySelector('section[lang="' + l + '"]'); }
+  function show(l) {
+    sections.forEach(function (s) { s.classList.toggle('on', s.lang === l); });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.to === l)); });
+    document.documentElement.lang = l;
+    document.querySelector('.brand').href = 'index.html?lang=' + l;
+    document.title = 'Wobbrick · ' + document.querySelector('section.on h2').textContent;
+  }
+  // ?lang=tr wins, then the visitor's own languages, then English.
+  var asked = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  var wanted = [asked].concat([].slice.call(navigator.languages || [navigator.language || 'en']));
+  var pick = wanted.map(function (l) { return l.toLowerCase().split('-')[0]; }).filter(function (l) { return /^[a-z]{2}$/.test(l) && known(l); })[0] || 'en';
+  show(pick);
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      show(b.dataset.to);
+      try { history.replaceState(null, '', '?lang=' + b.dataset.to); } catch (e) { /* opened as a file */ }
+    });
+  });
+})();
+</script>
 </body>
 </html>
